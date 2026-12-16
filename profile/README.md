@@ -4,7 +4,9 @@ We build software for the work that happens between systems. Our open-source too
 
 ## [Mailme for Mac](https://github.com/Mela-Roo-Inc/mailme)
 
-Put a report, note or attachment directly into your own Gmail inbox. Choose when it should arrive. Use Terminal, a script or an agent like Codex or Claude Code.
+**Let your agent email you. No new inbox or Mailme account.**
+
+With insert-only Gmail OAuth, a local tool like Codex or Claude Code can put a report in your inbox without permission to read your existing mail. Bring your own Google desktop OAuth client. The optional app password has broader access.
 
 ```sh
 brew install mela-roo-inc/tap/mailme
